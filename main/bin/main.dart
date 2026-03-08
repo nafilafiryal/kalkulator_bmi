@@ -36,3 +36,14 @@ void hitungBMI(double tinggiCm, double beratKg, List<Map<String, dynamic>> riway
     'kategori': kategori
   });
 }
+
+void tampilkanRiwayat(List<Map<String, dynamic>> riwayat) {
+  print('\n--- Riwayat Perhitungan BMI ---');
+  
+  for (var data in riwayat) {
+    print('Tinggi: ${data['tinggi']} cm, Berat: ${data['berat']} kg');
+    print('Hasil BMI: ${data['bmi'].toStringAsFixed(1)}');
+    print('Kategori: ${data['kategori']}');
+    print('-------------------------------');
+  }
+}
