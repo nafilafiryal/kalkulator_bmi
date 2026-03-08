@@ -10,6 +10,12 @@ void main() {
 }
 
 void hitungBMI(double tinggiCm, double beratKg, List<Map<String, dynamic>> riwayat) {
+
+  if (tinggiCm <= 0 || beratKg <= 0) {
+    print('Error: Tinggi dan berat badan tidak valid (harus lebih dari 0).');
+    return; 
+  }
+
   // Konversi tinggi dari cm ke m
   double tinggiM = tinggiCm / 100;
   
